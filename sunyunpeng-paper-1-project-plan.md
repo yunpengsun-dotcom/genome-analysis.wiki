@@ -10,31 +10,45 @@ What about genome structure, plasmids, SNPs, and antibiotic resistance potential
 Method
 1.DNA assembly (long reads PacBio) – 2.5 h
 Assembling PacBio long reads using Canu.
+
 2.DNA assembly (short + long reads Illumina + Nanopore) – 2 h (extra)
 Preliminary assembly using SPAdes.
+
 3.synteny plot
+
 4.Assembly evaluation – 1–2 h
 Evaluating assembly quality using QUAST.
+
 5.Assembly evaluation – 1–2 h (extra)
-Further assessment using additional metrics with QUAST.
+Further assessment using additional metrics with BUSCO.
+
 6.Structural and functional annotation – 2–8 h
 Predicting genes and functions using Prokka.
+
 7.Annotation refinement – 2–4 h (extra)
-Improving gene annotations using Prokka.
+Improving gene annotations using eggNOGmapper.
+
 8.Synteny comparison with closely related genome – 1–2 h
 Comparing assembled genome with a related genome using BLAST.
+
 9.Plasmid identification – 1–2 h (extra)
 Detecting plasmids using PlasmidSPAdes.
+
 10.Reads preprocessing (trimming + QC) – 50 min per file
 Removing low-quality reads and adapters from Raw RNA-seq FASTQ using Trimmomatic, and performing quality check using FastQC.
+
 11.RNA-seq reads alignment – 2–7 h
 Mapping Trimmed RNA-seq reads to the assembled genome using BWA.
+
 12.Differential expression analysis – 2–7 h
 Identifying differentially expressed genes under serum vs. enriched medium conditions using DESeq2.
+
 13.SNP calling – 2–4 h (extra)
 Identifying SNPs using Snippy / FreeBayes.
+
 14.Evaluate antibiotic resistance potential – 1–2 h (extra)
 Detecting AMR genes using ResFinder.
+
 15.Identify essential genes for growth in human serum – 1–2 h (extra)
 Processing Tn-seq data and identifying essential genes using Tnseq-tools.
 
