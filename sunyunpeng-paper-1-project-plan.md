@@ -15,6 +15,7 @@ Assembling PacBio long reads using Canu.
 Preliminary assembly using SPAdes.
 
 3.synteny plot
+use act
 
 4.Assembly evaluation – 1–2 h
 Evaluating assembly quality using QUAST.
@@ -30,27 +31,28 @@ Improving gene annotations using eggNOGmapper.
 
 8.Synteny comparison with closely related genome – 1–2 h
 Comparing assembled genome with a related genome using BLAST.
+(synteny plot use act)
 
 9.Plasmid identification – 1–2 h (extra)
-Detecting plasmids using PlasmidSPAdes.
+just read the data from canu.
 
 10.Reads preprocessing (trimming + QC) – 50 min per file
 Removing low-quality reads and adapters from Raw RNA-seq FASTQ using Trimmomatic, and performing quality check using FastQC.
 
 11.RNA-seq reads alignment – 2–7 h
-Mapping Trimmed RNA-seq reads to the assembled genome using BWA.
+Mapping Trimmed RNA-seq reads to the assembled genome using BWA.need a tool to count how many reads align genes
 
 12.Differential expression analysis – 2–7 h
 Identifying differentially expressed genes under serum vs. enriched medium conditions using DESeq2.
 
 13.SNP calling – 2–4 h (extra)
-Identifying SNPs using Snippy / FreeBayes.
+Identifying SNPs using BCFtools.
 
 14.Evaluate antibiotic resistance potential – 1–2 h (extra)
-Detecting AMR genes using ResFinder.
+Detecting AMR genes using ResFinder(online version).
 
 15.Identify essential genes for growth in human serum – 1–2 h (extra)
-Processing Tn-seq data and identifying essential genes using Tnseq-tools.
+Processing Tn-seq data and identifying essential genes using mapping and read the genomices.
 
 tree file
 ├── 01_DNA_assembly_PacBio
