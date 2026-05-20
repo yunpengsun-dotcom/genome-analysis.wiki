@@ -38,15 +38,15 @@
 
 Most of the assembly (especially the main contig) shows extensive homology with the reference.
 
-## 5. RNA‑seq read pre‑processing and quality control
+5. RNA‑seq read pre‑processing and quality control
 
 5.1 Trimming
 Trimmomatic was used to remove adapters and low‑quality bases (phred < 20, sliding window 4:15).  
 Paired‑end reads were retained for all samples.
 
- 5.2 Quality control (FastQC)
+5.2 Quality control (FastQC)
 
-#### Raw reads (summary)
+Raw reads (summary)
 - Each sample had between 23–27 million paired reads.
 - GC% ranged from 42–45%.
 - Base quality: Q30 > 90% (visual inspection of FastQC reports).
