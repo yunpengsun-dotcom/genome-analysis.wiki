@@ -115,5 +115,5 @@ Trimmed reads (paired‑end only)
 - RNA‑seq data processing (Trimmomatic + FastQC) yielded clean reads suitable for alignment, with Q30 > 95% after trimming.
 - Approximately 87% of BH reads and 63% of Serum reads were successfully assigned to annotated features.
 - DESeq2 identified 1336 differentially expressed genes (|log2FC|>1, padj<0.05) when comparing serum to rich medium, with roughly equal numbers of up‑ and down‑regulated genes.
-- This comprehensive analysis provides a valuable resource for understanding the transcriptional response of *E. faecalis* to serum exposure.
+
 
