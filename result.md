@@ -102,7 +102,6 @@ Trimmed reads (paired‑end only)
 
 **Visual outputs (available in the repository):**  
 - Volcano plot  
-- MA plot  
 - PCA plot  
 - Heatmap of significant genes  
 
