@@ -124,8 +124,6 @@ nt alignment and quantification are not biased by technical artefacts.
 
 - **Volcano plot:** Points with |log2FC| > 1 and -log10(padj) > 1.3 (padj < 0.05) are colored red (up) and blue (down). The vast majority of significant genes lie far from the origin, showing strong differential expression and very low p‑values.
 
-- **MA plot:** The log2 fold change is plotted against the mean normalized count. No systematic trend (e.g., higher fold change for lowly expressed genes) is observed, indicating that normalization worked properly. Most significant genes are spread across the entire expression range.
-
 - **Heatmap:** Rows are significant genes, columns are samples. Two main clusters emerge: one group of genes highly expressed in BH and low in Serum, and another group with the opposite pattern. This visualisation highlights the global transcriptional reprogramming upon serum exposure.
 
 ---
