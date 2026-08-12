@@ -105,7 +105,7 @@ Trimmed reads (paired‑end only)
 - PCA plot  
 - Heatmap of significant genes  
 
-> PCA plot showed clear separation of BH and Serum samples along PC1, confirming that the serum condition is the major source of transcriptome variation.
+> PCA analysis revealed a clear separation between the Serum and BH sample groups primarily along PC1, with PC1 accounting for the total variance (100%). The Serum biological replicates clustered tightly, indicating good intra-group reproducibility. Although the BH samples were clearly distinct from the Serum samples, they showed a degree of dispersion along the PC2 axis, suggesting potentially higher biological variation within the BH group.
 
 8. Summary
 
