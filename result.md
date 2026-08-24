@@ -107,6 +107,7 @@ Trimmed reads (paired‑end only)
 
 > PCA analysis revealed a clear separation between the Serum and BH sample groups primarily along PC1, with PC1 accounting for the total variance (100%). The Serum biological replicates clustered tightly, indicating good intra-group reproducibility. Although the BH samples were clearly distinct from the Serum samples, they showed a degree of dispersion along the PC2 axis, suggesting potentially higher biological variation within the BH group.
 
+ACT alignment results show the genomic similarity and homology between the EFM assembly result and the reference genome. Red and blue blocks represent regions with similar sequences, while connector bands indicate corresponding regions between the two genomes. Large, continuous regions indicate high conservation, while variations in the direction or position of connector bands indicate genomic rearrangements or differences in genome organization.
 8. Summary
 
 - A high‑quality draft genome of *E. faecalis* was assembled (N50 = 2.76 Mb, 9 contigs) and annotated with 3118 protein‑coding genes.
